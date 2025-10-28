@@ -1,0 +1,2 @@
+untuk database disini saya menggunakan mysql langsung tanpa third party seperti XAMPP
+harap periksa file connectDB.php untuk konfigurasi ulang koneksi database mysql sesuai dengan perangkat masing-masing

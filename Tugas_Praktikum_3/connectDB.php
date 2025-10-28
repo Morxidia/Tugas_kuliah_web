@@ -1,6 +1,6 @@
 <?php
 $hostname = "localhost"; //hostname
-$username = "root";      //username untuk login ke mysql
+$username = "prak";      //username untuk login ke mysql
 $password = "admin";          //password untuk login ke mysql
 $database = "bimble_prakcase";          //nama database
 
