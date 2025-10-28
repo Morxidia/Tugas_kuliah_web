@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    font-family: "Source Code Pro", monospace;
+}
+
+#body{
+    margin: 0;
+    background-color: #708993;
+}
+
+.display-none{
+    display: none;
+}
+
+#form-container{
+    background-color: #E7F2EF;
+    margin: 25px auto;
+    padding: 15px;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    color: #19183B;
+}
+
+#user-data-display{
+    background-color: #E7F2EF;
+    margin: 25px auto;
+    padding: 15px;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    color: #19183B;
+}
